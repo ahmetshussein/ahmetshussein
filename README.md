@@ -1,16 +1,28 @@
-## Hi there 👋
+# Ahmet Kamal
 
-<!--
-**ahmetshussein/ahmetshussein** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Full-Stack & AI Engineer
 
-Here are some ideas to get you started:
+Building SaaS, AI and automation platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+- React
+- Next.js
+- Node.js
+- TypeScript
+- PostgreSQL
+- AWS
+- Docker
+- OpenAI
+
+## Current Projects
+
+### Chattype
+AI-powered business automation and knowledge management platform.
+
+### Tabin
+Community-driven parking marketplace.
+
+## Connect
+
+LinkedIn: https://linkedin.com/in/ahmetkamal
